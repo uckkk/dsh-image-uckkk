@@ -1,0 +1,15 @@
+{
+  "name": "dsh-image",
+  "version": "0.1.0",
+  "description": "图片处理：读取图片尺寸/格式、缩放与格式转换（内置 ffmpeg，跨平台）",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": { ".": "./lib/index.js", "./cordis.patch.yml": "./cordis.patch.yml", "./package.json": "./package.json" },
+  "files": ["lib/index.js", "cordis.patch.yml", "README.md", "LICENSE"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "dependencies": { "@ffmpeg-installer/ffmpeg": "^1.1.0" },
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "image", "resize", "图片", "缩放"],
+  "author": "istone <ad571@qq.com>",
+  "license": "MIT",
+  "peerDependencies": { "@deepseek-ai/cordis": "^4.0.1", "@deepseek-ai/dsh-tools": ">=0.1.0-rc.6" }
+}
