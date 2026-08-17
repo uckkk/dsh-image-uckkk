@@ -1,4 +1,4 @@
-# dsh-image · 图片处理
+# dsh-image-uckkk · 图片处理
 
 读取图片尺寸/格式、缩放与格式转换。基于内置 ffmpeg 二进制（跨平台）。纯 Node 实现。
 
@@ -12,9 +12,9 @@
 ## 安装
 
 ```bash
-dsh plugin add dsh-image
+dsh plugin add dsh-image-uckkk
 ```
-安装后在 profile 的 `package.json` 的 `dsh.profile.bundles` 中加入 `"dsh-image"`。
+安装后在 profile 的 `package.json` 的 `dsh.profile.bundles` 中加入 `"dsh-image-uckkk"`。
 
 ## 用法示例
 
